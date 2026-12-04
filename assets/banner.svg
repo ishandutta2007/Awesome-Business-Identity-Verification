@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Awesome Business and Identity Verification — KYB, KYC, UBO discovery and AML screening resources">
+  <title>Awesome Business &amp; Identity Verification</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="50%" stop-color="#0d1b33"/>
+      <stop offset="100%" stop-color="#0a1526"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e3a5f" stroke-width="1" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+
+  <!-- animated ambient glows (behind the title panel) -->
+  <circle r="180" fill="url(#glowA)">
+    <animate attributeName="cx" values="120;260;120" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;150;80" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="200" fill="url(#glowB)">
+    <animate attributeName="cx" values="1120;980;1120" dur="16s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="250;180;250" dur="13s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- top strip: registry signals flowing between nodes -->
+  <g stroke="url(#stroke)" stroke-width="1.4" fill="none" opacity="0.75">
+    <path d="M0 52 H120 L160 30 H320 L360 52 H520">
+      <animate attributeName="stroke-dasharray" values="0 600;200 400;600 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M680 52 H840 L880 30 H1040 L1080 52 H1200" opacity="0.6">
+      <animate attributeName="stroke-dasharray" values="0 600;600 0;0 600" dur="12s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="160" cy="30" r="3.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="52" r="3.5"><animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="30" r="3.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1040" cy="52" r="3.5"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- left: animated verification flow -->
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">
+    <rect x="58" y="112" width="150" height="34" rx="17" fill="#0f2540" stroke="#3b82f6" stroke-opacity="0.85"/>
+    <text x="133" y="134" text-anchor="middle" fill="#cfe0ff">🏢 KYB · REGISTRY</text>
+    <rect x="58" y="176" width="150" height="34" rx="17" fill="#0f2540" stroke="#8b5cf6" stroke-opacity="0.85"/>
+    <text x="133" y="198" text-anchor="middle" fill="#e3d6ff">🔍 UBO · OWNERSHIP</text>
+    <rect x="58" y="240" width="150" height="34" rx="17" fill="#0f2540" stroke="#22d3ee" stroke-opacity="0.85"/>
+    <text x="133" y="262" text-anchor="middle" fill="#c6f4fb">🤳 KYC · LIVENESS</text>
+  </g>
+  <g stroke="#2f5b8f" stroke-width="2" stroke-dasharray="5 5">
+    <line x1="133" y1="146" x2="133" y2="176">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="133" y1="210" x2="133" y2="240">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- right: animated coverage bars -->
+  <g fill="#3b82f6">
+    <rect x="960" y="215" width="20" height="55" rx="5" opacity="0.85">
+      <animate attributeName="height" values="55;95;55" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="215;175;215" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="170" width="20" height="100" rx="5" fill="#6366f1" opacity="0.9">
+      <animate attributeName="height" values="100;60;100" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="170;210;170" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1032" y="195" width="20" height="75" rx="5" fill="#8b5cf6" opacity="0.85">
+      <animate attributeName="height" values="75;120;75" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="195;150;195" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1068" y="160" width="20" height="110" rx="5" fill="#22d3ee" opacity="0.9">
+      <animate attributeName="height" values="110;70;110" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="160;200;160" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1104" y="200" width="20" height="70" rx="5" fill="#38bdf8" opacity="0.8">
+      <animate attributeName="height" values="70;110;70" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="200;160;200" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- foreground title panel: keeps text readable above every animation -->
+  <rect x="292" y="92" width="616" height="184" rx="26" fill="#060c18" fill-opacity="0.88" stroke="#2b4d7d" stroke-opacity="0.85"/>
+  <text x="600" y="164" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="42" font-weight="700" fill="#ffffff">Awesome Business &amp;</text>
+  <text x="600" y="210" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="42" font-weight="700" fill="#ffffff">Identity Verification</text>
+  <text x="600" y="243" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9fc0ff" letter-spacing="2.4">KYB · KYC · UBO DISCOVERY · AML SCREENING</text>
+  <rect x="470" y="256" width="260" height="3" rx="1.5" fill="url(#stroke)">
+    <animate attributeName="width" values="120;300;120" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="540;450;540" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- bottom strip: scrolling compliance ticker line -->
+  <line x1="0" y1="312" x2="1200" y2="312" stroke="#1d3557" stroke-width="1"/>
+  <g stroke="#22d3ee" stroke-width="2" opacity="0.7">
+    <line x1="0" y1="322" x2="1200" y2="322" stroke-dasharray="14 26">
+      <animate attributeName="stroke-dashoffset" values="0;-80" dur="3s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  <g fill="#1f4d7a">
+    <circle cx="70" cy="292" r="2"/><circle cx="100" cy="292" r="2"/><circle cx="130" cy="292" r="2"/>
+    <circle cx="1070" cy="292" r="2"/><circle cx="1100" cy="292" r="2"/><circle cx="1130" cy="292" r="2"/>
+  </g>
+</svg>

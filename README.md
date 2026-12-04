@@ -1,30 +1,24 @@
-# Awesome-Business-Identity-Verification
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome Business and Identity Verification banner — KYB registry checks, UBO discovery, KYC biometrics and AML screening" width="100%">
+</div>
 
-## Top Business & Identity Verification (KYB / KYC) Ecosystem
+<h1 align="center">🔎 Awesome Business &amp; Identity Verification — KYB, KYC &amp; AML</h1>
+
+<p align="center"><strong>Compare KYB (Know Your Business) and KYC (Know Your Customer) platforms, identity verification APIs, UBO discovery tools, sanctions screening engines and open-source onboarding software — with real pricing and free-tier limits.</strong></p>
 
 <div align="center">
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="#-sector-overview--market-dynamics"><img src="https://img.shields.io/badge/Market-~%2415--18B-blue?style=flat-square" alt="Market size"/></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"/></a> <a href="#-how-to-contribute"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"/></a> <a href="https://github.com/ishandutta2007/Awesome-Business-Identity-Verification/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Identity-Verification?style=social" alt="GitHub stars"/></a> <a href="https://github.com/ishandutta2007/Awesome-Business-Identity-Verification/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-Identity-Verification?style=social" alt="GitHub forks"/></a> <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
 ---
 
-# 🚀 Awesome Business & Identity Verification
+# 🚀 Awesome Business & Identity Verification (KYB / KYC)
 
 > 🌟 A curated directory of leading enterprise KYB (Know Your Business) & KYC (Know Your Customer) verification platforms, identity orchestration suites, open-source KYB/KYC onboarding engines, sanctions/PEP screening datasets, biometric liveness & OCR SDKs, and Decentralized Identity (DID) frameworks for **Corporate Entity Verification**, **UBO Discovery**, and **AML Compliance**.
+
+**In this list:** [KYB API & business verification vendors](#️-saas--hosted-platforms) · [KYC / identity verification pricing](#️-saas--hosted-platforms) · [open-source KYC software](#️-open-source-github-projects) · [UBO & beneficial ownership registers](#️-open-source-github-projects) · [sanctions & PEP screening](#️-open-source-github-projects) · [face liveness & document OCR](#️-open-source-github-projects) · [W3C DID & Verifiable Credentials](#️-open-source-github-projects).
 
 ---
 
@@ -54,13 +48,17 @@ This repository tracks the end-to-end business and identity verification stack:
 
   - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
 
-- [📈 Star History](#-star-history)
-
-- [💖 Support](#-support)
+- [❓ FAQ](#-frequently-asked-questions)
 
 - [🤝 How to Contribute](#-how-to-contribute)
 
 - [⚖️ Disclaimer](#️-disclaimer)
+
+- [💖 Support](#-support)
+
+- [🔎 Keywords](#-keywords)
+
+- [📈 Star History](#-star-history)
 
 ---
 
@@ -126,3 +124,79 @@ Self-hostable building blocks for KYB/KYC pipelines: onboarding orchestration, c
 | **[OpenOwnership Register](https://github.com/OpenOwnership/register)** [![GitHub stars](https://img.shields.io/github/stars/OpenOwnership/register?style=social&color=white)](https://github.com/OpenOwnership/register/stargazers) | 20 | 🏢 Beneficial ownership | Reference implementation of a public beneficial-ownership (UBO) register built on the BODS data standard. |
 
 ---
+
+## ❓ Frequently Asked Questions
+
+### What is KYB (Know Your Business) verification?
+
+KYB is the business equivalent of KYC: a platform checks that a company legally exists, is in good standing, and that the people who own or control it are who they claim to be. A typical **KYB API** call combines Secretary of State registry data, an IRS EIN/TIN match, a GLEIF LEI lookup, UCC lien and litigation checks, and UBO (Ultimate Beneficial Owner) discovery from ownership filings.
+
+### What is the difference between KYC and KYB?
+
+**KYC (Know Your Customer)** verifies an individual — government ID, selfie or liveness check, SSN/national ID match, and sanctions/PEP screening. **KYB (Know Your Business)** verifies a legal entity and then links it to verified individuals through beneficial-ownership data. Most regulated onboarding needs both: verify the company, then verify its directors and 25%+ owners with KYC.
+
+### Which is the best KYB / KYC provider in 2026?
+
+There is no single best vendor — it depends on coverage and budget. For developer-first **identity verification pricing**, Stripe Identity starts at **$1.50 per verification**; for self-serve KYC with monthly credits, Socure Launch starts at **$0.80 per evaluation** with **$1,000 free credits every month**; for global cross-border KYB coverage, Trulioo and Alloy orchestrate hundreds of registries and data sources. Compare the pricing and free-tier columns above before shortlisting two or three vendors for a pilot.
+
+### Is there an open-source KYC / KYB solution?
+
+Yes. **Ballerine** is the leading open-source KYB/KYC onboarding and risk orchestration engine. For the data and biometric layers, teams combine **OpenSanctions** or **Moov Watchman** for sanctions/PEP screening, **Tesseract**, **PaddleOCR** or **PassportEye** for document and MRZ extraction, and **InsightFace**, **DeepFace** or **CompreFace** for face match and liveness. All of them are listed in the open-source table above with star counts.
+
+### How much does business verification cost?
+
+Published starting rates in 2026 run from about **$0.73–$1.50 per document or identity check** at volume, while orchestration platforms are sold as annual contracts (Vendr median: **$4,500/year for Trulioo**, **$25,000/year entry for Alloy**, **$95,333/year for Sardine**). KYB checks that unwrap ownership graphs typically cost several times more than a single KYC check.
+
+### How do I choose between a KYB specialist and an identity orchestration platform?
+
+Pick a **KYB specialist** (e.g. Middesk, Trulioo) when registry depth, UBO discovery and entity resolution are the hard part. Pick an **orchestration platform** (e.g. Alloy, Sardine) when you already use multiple data vendors and need one decisioning layer, policy engine and audit trail across KYC, KYB, fraud and ongoing monitoring.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome — this list stays useful only if it stays current:
+
+1. 🍴 Fork the repository and create a branch (`git checkout -b add-vendor`).
+2. ➕ Add the product or project in the correct section, keeping tables sorted (SaaS by company size, open source by stars).
+3. 💵 For SaaS entries, include a **specific published starting price** and a **concrete free-tier or trial limit** — "custom" and "N/A" are not accepted.
+4. ✅ Open a pull request describing the change and a source for any pricing figure.
+
+Found stale pricing or a dead link? Please open an issue.
+
+---
+
+## ⚖️ Disclaimer
+
+This list is a community resource, not legal, tax or compliance advice. Pricing, valuations and free-tier limits change frequently and are compiled from vendor pricing pages and public buyer benchmarks (Vendr, G-Cloud listings, vendor docs) as of **December 2026** — always confirm current terms with the vendor before purchasing. All trademarks belong to their respective owners. No vendor paid for inclusion or placement.
+
+---
+
+## 💖 Support
+
+Thank you for reading! 🙏 If this list saved you hours of vendor research, please help it reach the next person comparing KYB/KYC platforms:
+
+- ⭐ **Star** this repository — it is the single biggest signal that helps others find it.
+- 🍴 **Fork** it to keep your own shortlist, or send a pull request with a missing vendor.
+- 📣 **Share** it with your compliance, risk or fintech engineering team (LinkedIn, X, Slack, internal docs).
+- 🐛 **Report** outdated pricing or broken links via an issue.
+
+☕ If you'd like to support the maintenance work directly, you can **buy me a coffee** through my GitHub Sponsors dashboard:
+
+<div align="center">
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-Sponsor-ff69b4?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Buy me a coffee via GitHub Sponsors" /></a>
+
+</div>
+
+---
+
+## 🔎 Keywords
+
+`KYB` · `KYC` · `know your business` · `know your customer` · `business verification API` · `identity verification` · `IDV` · `UBO discovery` · `beneficial ownership` · `AML screening` · `sanctions screening` · `PEP screening` · `OFAC` · `FinCEN BOI` · `AMLD6` · `eIDAS 2.0` · `document verification` · `biometric liveness` · `face match` · `MRZ OCR` · `ePassport NFC` · `onboarding orchestration` · `fraud prevention` · `synthetic identity` · `W3C Verifiable Credentials` · `DID` · `open source KYC` · `awesome list`
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Identity-Verification&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Identity-Verification&type=date&legend=top-left)
